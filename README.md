@@ -9,7 +9,8 @@
 
 ## 📥 تحميل APK جاهز للتثبيت
 
-ادخل لصفحة **[Releases](https://github.com/mohamedlakehali24-alt/al-jassous-dz/releases/latest)** وحمّل ملف **`AlJassousDZ.apk`** (الحجم ~775 KB).
+- **[⬇️ تحميل مباشر — AlJassousDZ.apk (775 KB)](https://github.com/mohamedlakehali24-alt/al-jassous-dz/raw/main/AlJassousDZ.apk)**
+- أو من صفحة **[الإصدارات (Releases)](https://github.com/mohamedlakehali24-alt/al-jassous-dz/releases/latest)**
 
 *(بعد التحميل، افتح الملف على تيليفونك وفعّل التثبيت من مصادر غير معروفة إذا طلبو منك.)*
 
